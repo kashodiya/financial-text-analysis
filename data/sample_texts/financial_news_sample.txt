@@ -1,0 +1,41 @@
+
+
+FINANCIAL TIMES
+August 28, 2025
+
+# Tech Stocks Tumble as Inflation Concerns Mount
+
+By Financial Reporter
+
+Technology stocks experienced their worst sell-off in six months yesterday as investors grew increasingly concerned about persistent inflation and the prospect of higher interest rates for longer.
+
+The tech-heavy Nasdaq Composite fell 3.2 percent, while the S&P 500 dropped 2.1 percent. The Dow Jones Industrial Average declined 1.5 percent, marking its fourth consecutive day of losses.
+
+"We're seeing a significant rotation out of growth stocks and into more defensive sectors," said Maria Rodriguez, chief market strategist at Global Investments. "The latest inflation data has spooked investors who were hoping for a more dovish pivot from the Federal Reserve."
+
+Consumer price index data released yesterday showed inflation running at 3.8 percent year-over-year, above economists' expectations of 3.5 percent. Core inflation, which excludes volatile food and energy prices, came in at 3.2 percent, also exceeding forecasts.
+
+The unexpected inflation surge has prompted traders to rapidly adjust their expectations for future interest rate cuts. Fed funds futures now indicate just one 25-basis-point cut this year, down from expectations of three cuts at the beginning of the month.
+
+"The market had gotten ahead of itself in pricing in rate cuts," said James Chen, portfolio manager at Eastern Capital. "Now we're seeing a painful repricing as investors come to terms with the 'higher for longer' interest rate environment."
+
+Among the hardest-hit stocks were semiconductor companies, with the Philadelphia Semiconductor Index dropping 4.8 percent. Artificial intelligence darling NeuralTech plunged 7.2 percent, while cloud computing giant CloudForce fell 5.6 percent.
+
+Treasury yields rose sharply in response to the inflation data, with the 10-year yield climbing 15 basis points to 4.85 percent, its highest level since early 2024. The 2-year yield, which is more sensitive to Fed policy expectations, jumped 18 basis points to 4.92 percent.
+
+The dollar strengthened against a basket of currencies, reaching a three-month high. Gold prices fell 1.2 percent as higher real yields diminished the appeal of the non-yielding asset.
+
+Not all sectors suffered equally in yesterday's sell-off. Financial stocks showed relative resilience, with the S&P 500 Financials index down just 0.8 percent. Banks typically benefit from higher interest rates, which can boost net interest margins.
+
+"This rotation has further to run," warned Rodriguez. "Until we see clear evidence that inflation is sustainably moving toward the Fed's 2 percent target, growth stocks will remain under pressure."
+
+The market turbulence comes just days before Federal Reserve Chair Jerome Powell is scheduled to speak at the annual Jackson Hole Economic Symposium. Investors will be closely watching for any signals about the future path of monetary policy.
+
+"Powell's speech could be a pivotal moment for markets," said Chen. "If he acknowledges the stickiness of inflation and pushes back against rate cut expectations, we could see further volatility ahead."
+
+The VIX index, often referred to as Wall Street's "fear gauge," jumped 28 percent to 24.5, its highest level since March, indicating heightened investor anxiety.
+
+As markets brace for more potential turbulence, analysts are divided on whether this represents a buying opportunity or the beginning of a more prolonged correction.
+
+"For long-term investors, selective buying of quality growth companies at these lower valuations could prove rewarding," said Rodriguez. "But in the near term, caution is warranted as markets digest the new interest rate outlook."
+
