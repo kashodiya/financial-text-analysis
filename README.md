@@ -52,7 +52,7 @@ Run the web application:
 python run_analysis.py --web
 ```
 
-Then open your browser to http://localhost:56215
+Then open your browser to http://localhost:56215 or http://ec2-34-200-177-101.compute-1.amazonaws.com:56215
 
 #### Command Line
 
